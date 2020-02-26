@@ -1,0 +1,12 @@
+The Board of Education is planning the assignment of new students to schools for the next year. The schools belonging to the district have reported the number of new students they can receive (spots available). Also, student applications are complete, where each student reported their preference for each school, ranging from 1 (most preferred) to 5 (least preferred). If possible, in addition to satisfying the student preference, the Board wants to guarantee the shortest possible commute time for the students. For this reason, the Board has decided that no student can be assigned to a school that is more than 11 miles from their residence. In case a student cannot be assigned to the available schools, the Board has established partnerships with other schools to guarantee their enrollment. However, given their high cost, these partnerships should be used as a last resort. All the available information is shown in the tables below.
+
+What is the optimal assignment of students to schools so that the overall student satisfaction is the best possible? To answer these questions, proceed as follows.
+
+1. Formulate a linear optimization model to solve this problem. Specify parameters, decision variables, constraints, and objective function. Discuss the implications of the objective function chosen.
+2. Implement and solve this problem in AMPL. Report the details of your implementation (i.e., code and data used).
+3. Report a detailed plan to assign the students to schools. Also, report the utilized capacity for each school and the IDs of the students enrolled in the partnership program.
+4. After analyzing your results, members of the Board of Education make the following statements. You should answer each of them using convincing arguments.
+
+* “There are 40 new students and there are 42 spots available. Why do we need to use the partnership program?”
+* “Do you think we need to increase the capacity of any of the schools so that more students can be enrolled without using the partnership program? ” “Which schools will you expand? What other factors will you take into consideration to make this decision?”
+* “Do you think we should relax the 11-mile rule to 12 miles or more?” “What is the impact of this decision on the overall satisfaction and in the partnership program enrollment?”
