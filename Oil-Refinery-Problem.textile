@@ -1,0 +1,7 @@
+An oil refinery can buy two types of oil: light crude oil and heavy crude oil. The cost per barrel of these types is respectively $20 and $15. The following quantities of gasoline, kerosene, and jet fuel are produced per barrel of each type of oil. The crude oil refining process produces 0.05 and 0.1 barrels of contaminants per barrel of heavy and light crude oil refined, respectively.
+
+The refinery has contracted to deliver 2000 barrels of gasoline, 1500 barrels of kerosene, and 500 barrels of jet fuel. The refinery can process at most 9000 barrels of light crude oil, and no more than 6000 barrels of heavy crude oil. Formulate the problem of finding the number of barrels of each crude oil to refine that satisfies the demand and minimizes the total cost. An environmental regulation requires that the barrels of contaminants must not be more than 7% percent of the total refined barrels.
+
+1. Solve this problem using the graphical method. Show all the constraints with their corresponding equations in a graph and the resulting feasible region.
+2. Report the optimal solution and the optimal objective value.
+3. What is the optimal total production cost if the refinery decides not to comply with environmental regulation? If this is the case, what should be the fine that the environmental authority must impose on the refinery to force it to comply with the regulation? Explain your reasoning.
