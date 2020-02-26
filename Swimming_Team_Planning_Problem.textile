@@ -1,0 +1,25 @@
+A swimming coach needs to assign a set of swimmers (N) to a set of strokes (S) in order to participate in a set of medley relay competitions. The swimmers’ times for each stroke are given by tij, which indicates the best time of swimmer i ∈ N in stroke j ∈ S. A swimmer can participate in at most one competition. How can the coach assign swimmers to strokes to minimize the total relay swim times? 
+
+Table 1 shows the information available for 12 swimmers.
+
+1. Suppose that you are looking to create only one relay team with the swimmers in Table 1. Somebody tells you that the best way to do it is to proceed as follows:
+
+* Select the best swimmer per stroke. In case of a tie, choose randomly.
+* If a swimmer has been already selected, select the second best. If the second-best swimmer has been already selected, select the third best, and so on.
+
+a) Report the solution of this assignment if the swimmers’ times are examined in the sequence back, breast, fly, and free.
+b) Explain why this procedure does not guarantee an optimal assignment.
+c) Formulate an optimization problem to solve this problem. Specify parameters, decision variables, constraints, and objective function. Include constraints to indicate that a swimmer can compete in at most one stroke and that each stroke needs exactly one swimmer.
+d) Implement and solve this problem in AMPL. Use Gurobi as a solver. Report the details of your implementation (i.e., code and data used). Report a table summarizing swimmer, assigned stroke, and time.
+
+2. Suppose that you have to create two relay teams, one for each gender.
+
+a) What do you expect about the relay teams’ times with respect to the solution in Part 1? 
+b) Use your model and implementation from Part 1(d) to create the teams. Report a table for each team summarizing swimmer, assigned stroke, and time.
+
+3. The competitiveness of a relay team is assessed by comparing its swimming time with respect to a national standard time t. If the swimming time of a team is less than t, then the team is said to be competitive. The current coach wants to create 2 competitive teams with the swimmers in Table 1 (regardless of the gender). The national standard time is t = 75.5.
+
+a) Somebody suggests using an objective function that minimizes the sum of the swimming times for both teams. Explain why this is not a good idea. Provide numerical evidence of your arguments.
+b) Formulate an optimization problem to solve this problem. Specify parameters, decision variables, constraints, and objective function.
+c) Implement and solve this problem in AMPL. Use Gurobi as a solver. Report the details of your implementation (i.e., code and data used). Report a table summarizing swimmer, assigned stroke, team, and time.
+d) Compare your solution with that in Part 2. Is this result expected? Explain.
